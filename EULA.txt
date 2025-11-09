@@ -1,1 +1,45 @@
+End User License Agreement (EULA) for NoteStack Plugin
+Effective Date: November 09, 2025
 
+By installing, launching, or continuing to use this Plugin, you are deemed to have accepted all the terms of this Agreement.
+
+1. License Grant
+1.1 Memory ("Licensor") grants you ("Licensee") a non-exclusive, non-transferable, non-sublicensable, limited license to download, install, and use the NoteStack plugin ("the Plugin") worldwide, solely in compliance with the JetBrains IDE Terms of Use.
+
+2. Restrictions
+The Licensee shall not:
+(a) Modify, reverse engineer, decompile, disassemble, or otherwise alter the Plugin in whole or in part;
+(b) Rent, lease, lend, sublicense, sell, or distribute the Plugin;
+(c) Remove or alter any copyright, trademark, or other proprietary notices contained within the Plugin.
+
+3. Ownership
+All rights, including intellectual property rights, in and to the Plugin are and shall remain the exclusive property of the Licensor. This Agreement does not transfer any ownership of the Plugin to you.
+
+4. Data Collection and Privacy
+4.1 Data Handling Principle: The Licensor highly values user privacy. The core functionality of the Plugin involves local processing. In principle, all data created by you (such as notes, configurations, etc.) is stored on your local device, and the Licensor will not actively collect or transmit such data.
+4.2 Information That May Be Collected: To improve product experience and troubleshoot errors, the Plugin may collect anonymous, non-personally identifiable technical information, such as the Plugin version number, IDE type and version, and anonymous crash reports. This information cannot be used to identify your personal identity.
+4.3 Privacy Policy Updates: The Licensor reserves the right to update the privacy policy. Any material changes will be notified on the agreement update page (see Section 9). If you disagree with the updated privacy policy, you should stop using the Plugin.
+
+5. Disclaimer
+THE PLUGIN IS PROVIDED "AS IS". THE LICENSOR EXPRESSLY DISCLAIMS:
+(a) ANY AND ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT;
+(b) ANY WARRANTY THAT THE PLUGIN WILL BE UNINTERRUPTED OR ERROR-FREE.
+(c) ANY WARRANTY THAT THE PLUGIN, AS A PRODUCTIVITY TOOL, IS FIT FOR ANY PARTICULAR PURPOSE OR ENVIRONMENT (SUCH AS MISSION-CRITICAL SYSTEMS).
+(d) YOU UNDERSTAND AND ACKNOWLEDGE THAT YOU ARE SOLELY RESPONSIBLE FOR REGULARLY BACKING UP ALL NOTES, DATA, AND RELATED INFORMATION CREATED AND STORED THROUGH THE PLUGIN. THE LICENSOR SHALL NOT BE LIABLE FOR ANY FORM OF DATA LOSS OR CORRUPTION.
+
+6. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR:
+(a) ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES;
+(b) ANY LOSS OF DATA, LOSS OF PROFITS, OR BUSINESS INTERRUPTION;
+(c) ANY LIABILITY, THE TOTAL AMOUNT OF WHICH SHALL NOT EXCEED THE AMOUNT YOU HAVE PAID TO THE LICENSOR FOR THE USE OF THE PLUGIN (IF ANY). IF THE PLUGIN IS PROVIDED FREE OF CHARGE, THE LICENSOR SHALL HAVE NO MONETARY LIABILITY WHATSOEVER.
+(d) THE FOREGOING LIMITATIONS SHALL NOT APPLY TO DAMAGES ARISING FROM THE LICENSOR'S INTENTIONAL MISCONDUCT OR GROSS NEGLIGENCE, NOR SHALL THEY APPLY TO LIABILITY THAT MAY NOT BE LAWFULLY LIMITED OR EXCLUDED UNDER APPLICABLE LAW (SUCH AS LIABILITY FOR PERSONAL INJURY).
+
+7. Termination
+The Licensor may terminate this license immediately if the Licensee breaches this Agreement. Upon termination, the Licensee must destroy all copies of the Plugin. Provisions of this Agreement regarding Ownership, Disclaimer, Limitation of Liability, and Privacy shall survive termination.
+
+8. Governing Law
+This Agreement shall be governed by and construed in accordance with the laws of the People's Republic of China.
+
+9. Agreement Updates
+9.1 The Licensor reserves the right to update this Agreement from time to time. The updated version will be published at: https://github.com/MemoryZy/Intellij-NoteStack/blob/main/EULA.txt. The Licensor shall use one or more reasonable methods, such as in-plugin notifications or project release page announcements, to notify the Licensee of the update.
+9.2 Your continued use of the Plugin after any such updates take effect constitutes your acceptance of the revised Agreement. If you do not agree to the updated Agreement, you must immediately cease using the Plugin.
