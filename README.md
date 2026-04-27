@@ -15,5 +15,6 @@ Heartfelt thanks to every donor who supports us! Your generosity helps us improv
 
 | Name | Website | Message | Amount |
 | --- | --- | --- | --- |
+| 爱心人士 |  |  | 1.00 CNY |
 
 <!-- DONORS_TABLE_EN_END -->
