@@ -1,5 +1,19 @@
 # NoteStack
 
-用树形笔记栈管理代码片段与灵感，让您的精彩思路不再丢失。
+告别四处散落的灵感草稿和代码片段，通过直观的树状结构，将零散想法与代码系统整合，助你打造专属知识库，让创作更流畅、更高效、更专注。
 
-Manage code snippets and inspiration with a tree-structured note stack,  ensuring your brilliant ideas are never lost.
+Say goodbye to scattered inspiration drafts and code snippets. With an intuitive tree structure, systematically integrate fragmented ideas and code, empowering you to build a personal knowledge base that makes creation more fluid, efficient, and focused.
+
+<br/>
+
+
+### Donors List
+
+Heartfelt thanks to every donor who supports us! Your generosity helps us improve and enhance the project. Thank you for your support!❤️
+
+<!-- DONORS_TABLE_EN_START -->
+
+| Name | Website | Message | Amount |
+| --- | --- | --- | --- |
+
+<!-- DONORS_TABLE_EN_END -->
